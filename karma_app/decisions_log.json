@@ -1,0 +1,53 @@
+[
+  {
+    "id": "20260628135604",
+    "summary": "We chose Redis over Postgres cache because reads are 10x more frequent",
+    "status": "SUPERSEDED",
+    "reason": "We moved off Redis to simplify infrastructure"
+  },
+  {
+    "id": "de7e62a",
+    "summary": "Update Nginx configuration to use new DuckDNS domain",
+    "status": "ACTIVE"
+  },
+  {
+    "id": "ef06b1e",
+    "summary": "Configure HTTPS port 443, SSL paths, and volume mounting in Nginx and docker-compose.yml",
+    "status": "ACTIVE"
+  },
+  {
+    "id": "b51f449",
+    "summary": "Configure frontend Nginx to support React Router fallback routing (try_files)",
+    "status": "ACTIVE"
+  },
+  {
+    "id": "06adf39",
+    "summary": "Fix CORS issue and hardcoded localhost API endpoints in frontend",
+    "status": "ACTIVE"
+  },
+  {
+    "id": "2693f8f",
+    "summary": "feat: configure unified single-server deployment via Docker Compose and Nginx",
+    "status": "ACTIVE"
+  },
+  {
+    "id": "9207ace",
+    "summary": "feat: implement forgot and reset password flow with Gmail SMTP",
+    "status": "ACTIVE"
+  },
+  {
+    "id": "dcc03c7",
+    "summary": "fix: resolve Google OAuth login/signup flow",
+    "status": "ACTIVE"
+  },
+  {
+    "id": "25f39f3",
+    "summary": "docs: Add comprehensive project documentation and setup instructions",
+    "status": "ACTIVE"
+  },
+  {
+    "id": "d5e5f59",
+    "summary": "Initial commit: Multi-Tenant Task Management System base structure and theme enhancements",
+    "status": "ACTIVE"
+  }
+]

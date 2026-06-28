@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Karma Decision Dashboard</title>
+<style>
+  body { font-family: -apple-system, sans-serif; background: #0f172a; color: #e2e8f0; margin: 0; padding: 40px; }
+  h1 { font-size: 28px; margin-bottom: 4px; }
+  .subtitle { color: #94a3b8; margin-bottom: 32px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .card { background: #1e293b; border-radius: 12px; padding: 16px 20px; border-left: 4px solid; }
+  .card .status { font-size: 11px; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; margin-bottom: 8px; }
+  .card .summary { font-size: 15px; line-height: 1.4; }
+  .legend { margin-top: 32px; display: flex; gap: 24px; font-size: 13px; color: #94a3b8; }
+  .dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 6px; }
+</style>
+</head>
+<body>
+  <h1>🧠 Karma Decision Dashboard</h1>
+  <div class="subtitle">A memory of engineering decisions, built on Cognee</div>
+  <div class="grid" id="grid"></div>
+  <div class="legend">
+    <span><span class="dot" style="background:#22c55e"></span>Active</span>
+    <span><span class="dot" style="background:#94a3b8"></span>Superseded</span>
+  </div>
+
+<script>
+  const nodes = [
+        { id: 0, label: "We chose Redis over Postgres cache because reads are 10x mor...", color: "#94a3b8", status: "SUPERSEDED" },
+        { id: 1, label: "Update Nginx configuration to use new DuckDNS domain", color: "#22c55e", status: "ACTIVE" },
+        { id: 2, label: "Configure HTTPS port 443, SSL paths, and volume mounting in ...", color: "#22c55e", status: "ACTIVE" },
+        { id: 3, label: "Configure frontend Nginx to support React Router fallback ro...", color: "#22c55e", status: "ACTIVE" },
+        { id: 4, label: "Fix CORS issue and hardcoded localhost API endpoints in fron...", color: "#22c55e", status: "ACTIVE" },
+        { id: 5, label: "feat: configure unified single-server deployment via Docker ...", color: "#22c55e", status: "ACTIVE" },
+        { id: 6, label: "feat: implement forgot and reset password flow with Gmail SM...", color: "#22c55e", status: "ACTIVE" },
+        { id: 7, label: "fix: resolve Google OAuth login/signup flow", color: "#22c55e", status: "ACTIVE" },
+        { id: 8, label: "docs: Add comprehensive project documentation and setup inst...", color: "#22c55e", status: "ACTIVE" },
+        { id: 9, label: "Initial commit: Multi-Tenant Task Management System base str...", color: "#22c55e", status: "ACTIVE" }
+  ];
+
+  const grid = document.getElementById('grid');
+  nodes.forEach(n => {
+    const card = document.createElement('div');
+    card.className = 'card';
+    card.style.borderLeftColor = n.color;
+    card.innerHTML = `<div class="status" style="color:${n.color}">${n.status}</div><div class="summary">${n.label}</div>`;
+    grid.appendChild(card);
+  });
+</script>
+</body>
+</html>
